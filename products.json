@@ -1,0 +1,252 @@
+[
+  {
+    "name": "Ноутбук ASUS VivoBook 15 X1504",
+    "warranty": 24,
+    "category": "Ноутбуки",
+    "price": 65000,
+    "characteristics": {
+      "CPU": "Intel Core i5-1235U",
+      "RAM": "16GB",
+      "Storage": "512GB SSD",
+      "Screen": "15.6",
+      "Matrix": "IPS",
+      "GPU": "Intel Iris Xe",
+      "OS": "Windows 11"
+    }
+  },
+  {
+    "name": "Ноутбук ASUS TUF Gaming F15",
+    "warranty": 24,
+    "category": "Ноутбуки",
+    "price": 98000,
+    "characteristics": {
+      "CPU": "Intel Core i7-12700H",
+      "RAM": "16GB",
+      "Storage": "1TB SSD",
+      "Screen": "15.6",
+      "Matrix": "IPS",
+      "GPU": "RTX 4060",
+      "RefreshRate": "144Hz"
+    }
+  },
+  {
+    "name": "Ноутбук Lenovo IdeaPad 5",
+    "warranty": 24,
+    "category": "Ноутбуки",
+    "price": 58000,
+    "characteristics": {
+      "CPU": "AMD Ryzen 5 5600U",
+      "RAM": "8GB",
+      "Storage": "512GB SSD",
+      "Screen": "15.6",
+      "Matrix": "IPS",
+      "GPU": "Radeon Graphics"
+    }
+  },
+  {
+    "name": "Ноутбук HP Omen 16",
+    "warranty": 24,
+    "category": "Ноутбуки",
+    "price": 125000,
+    "characteristics": {
+      "CPU": "Intel Core i9-12900H",
+      "RAM": "32GB",
+      "Storage": "1TB SSD",
+      "Screen": "16.1",
+      "Matrix": "IPS",
+      "GPU": "RTX 4070",
+      "RefreshRate": "165Hz"
+    }
+  },
+
+  {
+    "name": "Смартфон iPhone 15 Pro",
+    "warranty": 12,
+    "category": "Смартфоны",
+    "price": 120000,
+    "characteristics": {
+      "CPU": "Apple A17 Pro",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Screen": "6.1",
+      "Matrix": "OLED",
+      "Camera": "48MP",
+      "OS": "iOS"
+    }
+  },
+  {
+    "name": "Смартфон Samsung Galaxy S24 Ultra",
+    "warranty": 12,
+    "category": "Смартфоны",
+    "price": 140000,
+    "characteristics": {
+      "CPU": "Snapdragon 8 Gen 3",
+      "RAM": "12GB",
+      "Storage": "512GB",
+      "Screen": "6.8",
+      "Matrix": "AMOLED",
+      "Camera": "200MP",
+      "OS": "Android"
+    }
+  },
+  {
+    "name": "Смартфон Xiaomi Redmi Note 13",
+    "warranty": 12,
+    "category": "Смартфоны",
+    "price": 25000,
+    "characteristics": {
+      "CPU": "Snapdragon 685",
+      "RAM": "6GB",
+      "Storage": "128GB",
+      "Screen": "6.67",
+      "Matrix": "AMOLED",
+      "Camera": "108MP"
+    }
+  },
+
+  {
+    "name": "Телевизор LG OLED 65 C3",
+    "warranty": 24,
+    "category": "Телевизоры",
+    "price": 150000,
+    "characteristics": {
+      "Screen": "65",
+      "Matrix": "OLED",
+      "Resolution": "4K",
+      "SmartTV": "WebOS",
+      "RefreshRate": "120Hz"
+    }
+  },
+  {
+    "name": "Телевизор Samsung QLED 55 Q80C",
+    "warranty": 24,
+    "category": "Телевизоры",
+    "price": 95000,
+    "characteristics": {
+      "Screen": "55",
+      "Matrix": "QLED",
+      "Resolution": "4K",
+      "SmartTV": "Tizen",
+      "RefreshRate": "120Hz"
+    }
+  },
+
+  {
+    "name": "Монитор ASUS ROG Swift 27",
+    "warranty": 24,
+    "category": "Мониторы",
+    "price": 75000,
+    "characteristics": {
+      "Screen": "27",
+      "Matrix": "IPS",
+      "Resolution": "2K",
+      "RefreshRate": "240Hz",
+      "ResponseTime": "1ms"
+    }
+  },
+  {
+    "name": "Монитор Samsung Odyssey G7",
+    "warranty": 24,
+    "category": "Мониторы",
+    "price": 60000,
+    "characteristics": {
+      "Screen": "32",
+      "Matrix": "VA",
+      "Resolution": "2K",
+      "RefreshRate": "240Hz",
+      "ResponseTime": "1ms"
+    }
+  },
+
+  {
+    "name": "SSD Samsung 990 PRO 1TB",
+    "warranty": 60,
+    "category": "Комплектующие",
+    "price": 11000,
+    "characteristics": {
+      "Type": "NVMe",
+      "Capacity": "1TB",
+      "Speed": "7450MB/s"
+    }
+  },
+  {
+    "name": "SSD Kingston NV2 2TB",
+    "warranty": 36,
+    "category": "Комплектующие",
+    "price": 14000,
+    "characteristics": {
+      "Type": "NVMe",
+      "Capacity": "2TB",
+      "Speed": "3500MB/s"
+    }
+  },
+
+  {
+    "name": "Оперативная память Corsair Vengeance 32GB",
+    "warranty": 36,
+    "category": "Комплектующие",
+    "price": 12000,
+    "characteristics": {
+      "Type": "DDR5",
+      "Capacity": "32GB",
+      "Frequency": "5600MHz"
+    }
+  },
+  {
+    "name": "Оперативная память Kingston Fury 16GB",
+    "warranty": 36,
+    "category": "Комплектующие",
+    "price": 6000,
+    "characteristics": {
+      "Type": "DDR4",
+      "Capacity": "16GB",
+      "Frequency": "3200MHz"
+    }
+  },
+
+  {
+    "name": "Видеокарта NVIDIA RTX 4070",
+    "warranty": 36,
+    "category": "Комплектующие",
+    "price": 85000,
+    "characteristics": {
+      "Memory": "12GB",
+      "Type": "GDDR6X",
+      "Architecture": "Ada Lovelace"
+    }
+  },
+  {
+    "name": "Видеокарта AMD Radeon RX 7800 XT",
+    "warranty": 36,
+    "category": "Комплектующие",
+    "price": 78000,
+    "characteristics": {
+      "Memory": "16GB",
+      "Type": "GDDR6",
+      "Architecture": "RDNA 3"
+    }
+  },
+
+  {
+    "name": "Принтер HP LaserJet Pro M404",
+    "warranty": 12,
+    "category": "Офисная техника",
+    "price": 22000,
+    "characteristics": {
+      "Type": "Лазерный",
+      "Color": "Черно-белый",
+      "Speed": "38ppm"
+    }
+  },
+  {
+    "name": "МФУ Canon PIXMA G3411",
+    "warranty": 12,
+    "category": "Офисная техника",
+    "price": 18000,
+    "characteristics": {
+      "Type": "Струйный",
+      "Color": "Цветной",
+      "WiFi": "Да"
+    }
+  }
+]
